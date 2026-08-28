@@ -21,6 +21,7 @@ A running list of things I've built, mostly at hackathons:
 - Mentor, **DEVLAUNCH Hackathon** (WPBrigade × iCodeGuru)
 - Judge, **[WordSprint](https://www.linkedin.com/posts/mezubair_wordsprint-judgerecognition-pakistanicoding-activity-7264670053504094209-W8rT)** and **Astronaut AI** hackathons
 - Volunteer DSA instructor, 6-week program on arrays, stacks, linked lists, binary search
+- Conducted a workshop on GitHub, MCP & AI Agents — live-built a working website end-to-end using an agentic MCP workflow
 
 ## Competitive Programming
 
