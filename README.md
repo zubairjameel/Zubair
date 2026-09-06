@@ -2,6 +2,7 @@
 
 A running list of things I've built, mostly at hackathons:
 
+- **[Kadmus](https://github.com/zubairjameel/personal-finance-agent)**: a 24/7 personal finance agent that remembers whether its advice worked, then reuses or abstains — Plaid bank sync, AWS spend daemon, Telegram, CockroachDB vector memory, MCP tools for live SQL *(CockroachDB × AWS Hackathon, Lead Engineer)*
 - **[Baby AI](https://github.com/zubairjameel/baby-ai-tr)**: simulates tabula rasa, an AI that only knows what you teach it, shown as a live 3D knowledge graph *(Google DeepMind Gemini 3 Hackathon)*
 - **[RouteLens](https://github.com/zubairjameel/RouteLens)**: figures out your location from a photo when GPS fails, using CLIP + Gemini *(lablab.ai Hackathon)*
 - **[MilkyWay](https://github.com/zubairjameel/Space-Biology-Knowledge-Engine)**: semantic search over 600+ NASA space biology papers *(NASA Space Apps Challenge)*
